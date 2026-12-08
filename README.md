@@ -42,59 +42,47 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `jql-v9.0.5` (2026-11-15)
-- **Last commit**: 2026-11-15
+- **Latest**: `jql-v9.0.6` (2026-12-07)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 1,693 · **Forks**: 34 · **Open issues**: 54 · **Contributors**: 18
+- **Stars**: 1,693 · **Forks**: 34 · **Open issues**: 56 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 268 · **Open PRs**: 0 · **Closed issues**: 54 · **Open issues**: 0 · **Commits**: 608
+- **Releases**: 79 · **Merged PRs**: 270 · **Open PRs**: 0 · **Closed issues**: 56 · **Open issues**: 0 · **Commits**: 611
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 7 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-07 | 2 | 7 | 0 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 9 | 15 | 0 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 9 | 22 | 0 | 1 | 0 | 0 |
-| 360d | 2025-12-11 | 13 | 29 | 0 | 1 | 0 | 0 |
-| last720d | 2024-12-16 | 20 | 43 | 0 | 2 | 0 | 63 |
+| 30d | 2026-11-08 | 3 | 9 | 0 | 3 | 0 | 8 |
+| last60d | 2026-10-09 | 3 | 9 | 0 | 3 | 0 | 12 |
+| 90d | 2026-09-09 | 3 | 9 | 0 | 3 | 0 | 12 |
+| last180d | 2026-06-11 | 10 | 24 | 0 | 3 | 0 | 34 |
+| 360d | 2025-12-13 | 14 | 31 | 0 | 3 | 0 | 45 |
+| last720d | 2024-12-18 | 21 | 45 | 0 | 4 | 0 | 66 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jql-v9.0.5-aarch64-apple-darwin.zip](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-aarch64-apple-darwin.zip) | 519.1 KiB | `native/darwin/arm64` |
-| [jql-v9.0.5-aarch64-apple-darwin.zip.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-aarch64-apple-darwin.zip.sha256) | 102 B | `native/darwin/arm64` |
-| [jql-v9.0.5-aarch64-unknown-linux-musl.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-aarch64-unknown-linux-musl.tar.gz) | 628.6 KiB | `native/linux/arm64/musl` |
-| [jql-v9.0.5-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-aarch64-unknown-linux-musl.tar.gz.sha256) | 111 B | `native/linux/arm64/musl` |
-| [jql-v9.0.5-arm-unknown-linux-musleabihf.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-arm-unknown-linux-musleabihf.tar.gz) | 650.2 KiB | `native/linux/arm/musl` |
-| [jql-v9.0.5-arm-unknown-linux-musleabihf.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-arm-unknown-linux-musleabihf.tar.gz.sha256) | 113 B | `native/linux/arm/musl` |
-| [jql-v9.0.5-loongarch64-unknown-linux-gnu.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-loongarch64-unknown-linux-gnu.tar.gz) | 521.6 KiB | `native/unknown` |
-| [jql-v9.0.5-loongarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-loongarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `other` |
-| [jql-v9.0.5-x86_64-apple-darwin.zip](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-x86_64-apple-darwin.zip) | 566.1 KiB | `native/darwin/x64` |
-| [jql-v9.0.5-x86_64-apple-darwin.zip.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-x86_64-apple-darwin.zip.sha256) | 101 B | `native/darwin/x64` |
-| [jql-v9.0.5-x86_64-pc-windows-msvc.zip](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-x86_64-pc-windows-msvc.zip) | 449.5 KiB | `native/win/x64` |
-| [jql-v9.0.5-x86_64-pc-windows-msvc.zip.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-x86_64-pc-windows-msvc.zip.sha256) | 104 B | `native/win/x64` |
-| [jql-v9.0.5-x86_64-unknown-linux-musl.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-x86_64-unknown-linux-musl.tar.gz) | 663.0 KiB | `native/linux/x64/musl` |
-| [jql-v9.0.5-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.5/jql-v9.0.5-x86_64-unknown-linux-musl.tar.gz.sha256) | 110 B | `native/linux/x64/musl` |
-
-## Distribution status
-
-Reported by **44** distros on [repology.org](https://repology.org/project/jql). **7** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `9.0.3` | ⚠️ outdated |
-| Debian 14 | `9.0.3` | ⚠️ outdated |
-| Homebrew | `9.0.5` | ✅ latest |
-| Nix unstable | `8.1.2` | ⚠️ outdated |
-| Alpine edge | `8.1.2` | ⚠️ outdated |
+| [jql-v9.0.6-aarch64-apple-darwin.zip](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-apple-darwin.zip) | 522.7 KiB | `native/darwin/arm64` |
+| [jql-v9.0.6-aarch64-apple-darwin.zip.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-apple-darwin.zip.sha256) | 102 B | `native/darwin/arm64` |
+| [jql-v9.0.6-aarch64-unknown-linux-musl.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-unknown-linux-musl.tar.gz) | 633.7 KiB | `native/linux/arm64/musl` |
+| [jql-v9.0.6-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-unknown-linux-musl.tar.gz.sha256) | 111 B | `native/linux/arm64/musl` |
+| [jql-v9.0.6-arm-unknown-linux-musleabihf.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-arm-unknown-linux-musleabihf.tar.gz) | 655.2 KiB | `native/linux/arm/musl` |
+| [jql-v9.0.6-arm-unknown-linux-musleabihf.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-arm-unknown-linux-musleabihf.tar.gz.sha256) | 113 B | `native/linux/arm/musl` |
+| [jql-v9.0.6-loongarch64-unknown-linux-gnu.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-loongarch64-unknown-linux-gnu.tar.gz) | 527.9 KiB | `native/unknown` |
+| [jql-v9.0.6-loongarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-loongarch64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `other` |
+| [jql-v9.0.6-x86_64-apple-darwin.zip](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-apple-darwin.zip) | 570.1 KiB | `native/darwin/x64` |
+| [jql-v9.0.6-x86_64-apple-darwin.zip.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-apple-darwin.zip.sha256) | 101 B | `native/darwin/x64` |
+| [jql-v9.0.6-x86_64-pc-windows-msvc.zip](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-pc-windows-msvc.zip) | 452.7 KiB | `native/win/x64` |
+| [jql-v9.0.6-x86_64-pc-windows-msvc.zip.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-pc-windows-msvc.zip.sha256) | 104 B | `native/win/x64` |
+| [jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz) | 665.7 KiB | `native/linux/x64/musl` |
+| [jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz.sha256) | 110 B | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -105,4 +93,4 @@ Install metadata for jql lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:21:34Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:31:23Z._
