@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 9 | 0 | 3 | 0 | 8 |
-| last60d | 2026-10-09 | 3 | 9 | 0 | 3 | 0 | 12 |
-| 90d | 2026-09-09 | 3 | 9 | 0 | 3 | 0 | 12 |
-| last180d | 2026-06-11 | 10 | 24 | 0 | 3 | 0 | 34 |
-| 360d | 2025-12-13 | 14 | 31 | 0 | 3 | 0 | 45 |
-| last720d | 2024-12-18 | 21 | 45 | 0 | 4 | 0 | 66 |
+| 30d | 2026-11-09 | 3 | 9 | 0 | 3 | 0 | 8 |
+| last60d | 2026-10-10 | 3 | 9 | 0 | 3 | 0 | 12 |
+| 90d | 2026-09-10 | 3 | 9 | 0 | 3 | 0 | 12 |
+| last180d | 2026-06-12 | 10 | 24 | 0 | 3 | 0 | 34 |
+| 360d | 2025-12-14 | 14 | 31 | 0 | 3 | 0 | 45 |
+| last720d | 2024-12-19 | 21 | 45 | 0 | 4 | 0 | 66 |
 
 ## Release assets
 
@@ -84,6 +84,18 @@ Lowest-scoring checks:
 | [jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz) | 665.7 KiB | `native/linux/x64/musl` |
 | [jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz.sha256) | 110 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **44** distros on [repology.org](https://repology.org/project/jql). **5** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `9.0.3` | ⚠️ outdated |
+| Debian 14 | `9.0.3` | ⚠️ outdated |
+| Homebrew | `9.0.6` | ✅ latest |
+| Nix unstable | `8.1.2` | ⚠️ outdated |
+| Alpine edge | `8.1.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for jql lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jql` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +105,4 @@ Install metadata for jql lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:31:23Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:06:49Z._
