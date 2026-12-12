@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 535235,
       "digest": "sha256:0c5946b32e70f83ceb2fb31461c4853e4e35650888748f23dd20fcfb6557189b",
-      "download_count": 29,
+      "download_count": 32,
       "created_at": "2026-12-07T20:55:00Z",
       "updated_at": "2026-12-07T20:55:01Z",
       "browser_download_url": "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-apple-darwin.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 648886,
       "digest": "sha256:879a659300f549aa6c7f5c1a82970b4ac0ac0e133dc44dbc07108c968eb4a89a",
-      "download_count": 25,
+      "download_count": 29,
       "created_at": "2026-12-07T20:48:42Z",
       "updated_at": "2026-12-07T20:48:43Z",
       "browser_download_url": "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 670884,
       "digest": "sha256:b5b7c21486d5589e3f51be1aa64625b0f315c01db128595092a2063bbbea0c9f",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-07T20:48:30Z",
       "updated_at": "2026-12-07T20:48:31Z",
       "browser_download_url": "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-arm-unknown-linux-musleabihf.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 583754,
       "digest": "sha256:51b883ffa1e73c402101f1d8c5a278db3a44c4b4601d446a6201cda8f13144d2",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-12-07T20:47:51Z",
       "updated_at": "2026-12-07T20:47:52Z",
       "browser_download_url": "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-apple-darwin.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 463545,
       "digest": "sha256:42125d5740e97e435d02bbe639f57185836fddc941529540cf351dd24353a036",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-12-07T20:48:00Z",
       "updated_at": "2026-12-07T20:48:01Z",
       "browser_download_url": "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-pc-windows-msvc.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 681718,
       "digest": "sha256:1db7b9411afaade0a3233f13779ad547e2336639913af9092a84a2c67691beb1",
-      "download_count": 118,
+      "download_count": 145,
       "created_at": "2026-12-07T20:48:15Z",
       "updated_at": "2026-12-07T20:48:15Z",
       "browser_download_url": "https://github.com/yamafaktory/jql/releases/download/jql-v9.0.6/jql-v9.0.6-x86_64-unknown-linux-musl.tar.gz"
