@@ -30,7 +30,7 @@ x install jql
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/26 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/27 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -58,12 +58,12 @@ x install jql
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 6 | 0 | 3 | 0 | 3 |
-| last60d | 2026-10-14 | 3 | 9 | 0 | 3 | 0 | 12 |
-| 90d | 2026-09-14 | 3 | 9 | 0 | 3 | 0 | 12 |
-| last180d | 2026-06-16 | 10 | 24 | 0 | 3 | 0 | 34 |
-| 360d | 2025-12-18 | 14 | 31 | 0 | 3 | 0 | 45 |
-| last720d | 2024-12-23 | 21 | 45 | 0 | 4 | 0 | 66 |
+| 30d | 2026-11-14 | 2 | 6 | 0 | 2 | 0 | 3 |
+| last60d | 2026-10-15 | 3 | 9 | 0 | 3 | 0 | 12 |
+| 90d | 2026-09-15 | 3 | 9 | 0 | 3 | 0 | 12 |
+| last180d | 2026-06-17 | 10 | 24 | 0 | 3 | 0 | 34 |
+| 360d | 2025-12-19 | 14 | 31 | 0 | 3 | 0 | 45 |
+| last720d | 2024-12-24 | 21 | 45 | 0 | 4 | 0 | 66 |
 
 ## Release 资产
 
@@ -93,4 +93,4 @@ jql 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T15:06:53Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:23:47Z._
