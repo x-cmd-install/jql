@@ -193,9 +193,9 @@
   subrepo: rust
   srcname: sys-apps/jql
   visiblename: sys-apps/jql
-  version: 9.0.5
+  version: 9.0.6
   origversion: null
-  status: outdated
+  status: newest
   summary: JSON Query Language, a fast and simple command-line tool to manipulate JSON data
   maintainers:
     - fallback-mnt-exherbo@repology
@@ -279,22 +279,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: rust-jql
-  binnames:
-    - jql
-    - rust-jql-debuginfo
-    - rust-jql-debugsource
-  visiblename: rust-jql
-  version: 8.0.7
-  origversion: 8.0.7-1.fc42
-  status: outdated
-  summary: JQL is a fast and simple command-line tool to manipulate JSON data
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: rust-jql
   binnames:
@@ -305,6 +289,22 @@
   version: 8.0.2
   origversion: 8.0.2-2.fc42
   status: legacy
+  summary: JQL is a fast and simple command-line tool to manipulate JSON data
+  licenses:
+    - MIT OR Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: rust-jql
+  binnames:
+    - jql
+    - rust-jql-debuginfo
+    - rust-jql-debugsource
+  visiblename: rust-jql
+  version: 8.0.7
+  origversion: 8.0.7-1.fc42
+  status: outdated
   summary: JQL is a fast and simple command-line tool to manipulate JSON data
   licenses:
     - MIT OR Apache-2.0
@@ -363,7 +363,7 @@
   binname: jql
   visiblename: textproc/jql
   version: 9.0.6
-  origversion: null
+  origversion: 9.0.6_1
   status: newest
   summary: JSON Query Language CLI tool built with Rust
   maintainers:
@@ -402,9 +402,9 @@
   srcname: textproc/jql
   binname: jql
   visiblename: jql
-  version: 9.0.5
+  version: 9.0.6
   origversion: null
-  status: outdated
+  status: newest
   summary: A JSON Query Language CLI tool
   maintainers:
     - herbygillot@github
