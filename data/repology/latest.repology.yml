@@ -1,3 +1,17 @@
+- repo: raspbian_testing
+  subrepo: main
+  srcname: rust-jql
+  binnames:
+    - jql
+  visiblename: rust-jql
+  version: 9.0.3
+  origversion: 9.0.3-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - ivancarvalho@google.com
+  categories:
+    - utils
 - repo: alpine_3_18
   subrepo: community
   srcname: jql
@@ -279,22 +293,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: release
-  srcname: rust-jql
-  binnames:
-    - jql
-    - rust-jql-debuginfo
-    - rust-jql-debugsource
-  visiblename: rust-jql
-  version: 8.0.2
-  origversion: 8.0.2-2.fc42
-  status: legacy
-  summary: JQL is a fast and simple command-line tool to manipulate JSON data
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: updates
   srcname: rust-jql
   binnames:
@@ -305,6 +303,22 @@
   version: 8.0.7
   origversion: 8.0.7-1.fc42
   status: outdated
+  summary: JQL is a fast and simple command-line tool to manipulate JSON data
+  licenses:
+    - MIT OR Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: rust-jql
+  binnames:
+    - jql
+    - rust-jql-debuginfo
+    - rust-jql-debugsource
+  visiblename: rust-jql
+  version: 8.0.2
+  origversion: 8.0.2-2.fc42
+  status: legacy
   summary: JQL is a fast and simple command-line tool to manipulate JSON data
   licenses:
     - MIT OR Apache-2.0
@@ -547,20 +561,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: raspbian_testing
-  subrepo: main
-  srcname: rust-jql
-  binnames:
-    - jql
-  visiblename: rust-jql
-  version: 9.0.3
-  origversion: 9.0.3-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ivancarvalho@google.com
-  categories:
-    - utils
 - repo: termux
   srcname: jql
   binname: jql
@@ -599,3 +599,28 @@
     - ivancarvalho@google.com
   categories:
     - universe/utils
+- repo: vaur
+  srcname: jql
+  binname: jql
+  visiblename: jql
+  version: 8.0.9
+  origversion: 8.0.9-1
+  status: outdated
+  summary: A JSON Query Language CLI tool
+  maintainers:
+    - exorcism@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: jql-bin
+  binname: jql-bin
+  visiblename: jql-bin
+  version: 9.0.6
+  origversion: 9.0.6-1
+  status: newest
+  summary: A JSON Query Language CLI tool
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - Apache-2.0
+    - MIT
